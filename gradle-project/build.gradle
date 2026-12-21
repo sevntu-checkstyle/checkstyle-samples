@@ -22,7 +22,7 @@ repositories {
     mavenCentral()
     // legacy repo, example usage
     maven {
-        url "https://sevntu-checkstyle.github.com/sevntu.checkstyle/maven2"
+        url "https://sevntu-checkstyle.github.io/sevntu.checkstyle/maven2"
     }
 }
 
