@@ -32,7 +32,7 @@ configurations {
 
 ext {
     checkstyleVersion = '11.0.0'
-    sevntuChecksVersion = '1.44.1'
+    sevntuChecksVersion = '1.45.0'
 }
 
 dependencies {
