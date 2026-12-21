@@ -17,7 +17,7 @@ jobs:
       - image: << parameters.image-name >>
     steps:
       - checkout
-      - run: sudo apt update && sudo apt install -y ant
+      - run: sudo rm -rf /etc/ssl/certs/java/cacerts && sudo apt update && sudo apt install -y ant
       - restore_cache:
           name: Restore Maven repo cache
           keys:
