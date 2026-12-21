@@ -31,7 +31,7 @@ configurations {
 }
 
 ext {
-    checkstyleVersion = '11.0.0'
+    checkstyleVersion = '14.2.0'
     sevntuChecksVersion = '1.45.0'
 }
 
