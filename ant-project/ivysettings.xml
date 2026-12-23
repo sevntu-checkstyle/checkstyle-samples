@@ -12,7 +12,11 @@
 		<ibiblio name="sevntu-checkstyle" m2compatible="true"
 			root="http://sevntu-checkstyle.github.io/sevntu.checkstyle/maven2/" />
 
-		<chain name="default" returnFirst="true">
+		<!-- dual="true" so artifacts are searched in the whole chain.
+		     Local .m2 can hold a pom without its jar, for example
+		     org.ow2.asm:asm, and with returnFirst alone the jar search
+		     stopped at local-maven-2 and never reached public. -->
+		<chain name="default" returnFirst="true" dual="true">
 			<resolver ref="local-maven-2"/>
 			<resolver ref="public" />
 			<resolver ref="sevntu-checkstyle" />
